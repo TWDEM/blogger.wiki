@@ -64,7 +64,10 @@ template　主題會有點雜亂，因為這支 xml 檔案雜夾了 CSS, javascr
 ![](https://i.imgur.com/8uZpUpI.png)
 ![](https://i.imgur.com/KxlfnhK.png)
 
-## 二、Cloudflare 設定
+8. 測試站改造完成，返回原始站台更新這支 xml 主題
+前面的部份記錄了如何以 [newsflash](http://www.templatesyard.com/2017/08/newsflash-responsive-blogger-template.html) 主題為基礎，在測試站台上進行修改調整的大致過程。改過的檔案已存放在[本資源庫](https://github.com/TWDEM/blogger)，請下載壓縮檔後解壓，並依照前述 3),4) 部份，將**theme-twdem-final.xml** 這支檔案上傳到原網誌主題區即可。
+
+## 二、Cloudflare 設定（for free SSL）
 
 因 google blogger 對使用自定網域名並未支援 https 安全連線，故需多做此道手續，一方面配合瀏覧器加強安全連線的政策，一方面保護訪客用戶安全。請直接參考本篇：[BLOGGER 自訂網址套用 CLOUDFLARE FLEXIBLE SSL 設定全流程](https://www.techcoke.com/2017/01/blogger-cloudflare-flexible-ssl-https-step.html)
 
