@@ -20,10 +20,52 @@ step 2. 第二件事是挑選一個樣式主題。之前曾提過，這個網站
 ![](https://i.imgur.com/lPG14U2.png)
 
 step 3. 接下來出現的畫面是詢問這款手機應用的功能作用是什麼，目前它大約提供的服務就是以下這八大項。建議新手測試，可以先挑 web app 這個選項，因為它需要填入的資訊只需一個網址即可。基本上這樣就算結束了（茶），androidcreator會接手下來的任務，在三分鐘內把 apk 檔案做好，並讓用戶可在左側欄位中的「Download app」地方下載此應用程式檔案。
+
 ![](https://i.imgur.com/sduOfzI.png)
+
 ![](https://i.imgur.com/lkg6ihr.png)
 
+![](https://i.imgur.com/yW4GnX3.png)
 
-step 4. 
+![](https://i.imgur.com/gDVvaw2.png)
 
-https://i.imgur.com/undefined.png
+
+### 精進修改
+前面新手入門介紹，快速地讓我們作了一個手機應用，安裝開啟它之後，就是一個連上（民主平台官網）的簡單app,所以基本上跟利用手機的瀏覧器打開網頁沒什麼不一樣（唯一的小差別是，在手機應用中，app 製作者可以利用它來傳送通知訊息，這點稍後會介紹） 
+接下來我們要修改強化此陽春 app  功能與豐富它的內容，所以請繼續看下去。
+
+一樣是在登入後，挑選欲進行更動的 app ,在左側即是它的「工作選單區」
+![](https://i.imgur.com/undefined.png)
+
+其中最常會使用到的，就是"sections" 它可以為原本有一個網站內容連結的 app 新增其它內容（功能）
+
+選擇「Create section」按鈕後，它會引導進入到各種功能選項，就有點類似上述新手入門 step 3　的步驟再重覆一次。換言之，在這款手機應用中可以包含多個網站，影片或文字等等內容。
+![](https://i.imgur.com/wQx3c3l.png)
+
+![](https://i.imgur.com/1hClM0G.png)
+
+因此光一個 web app 功能，就可以讓我們放入各種有的沒有的網路資源（但前提是該網頁要支援「響應式主題」否則在手機或平板上觀看會很不舒服）
+
+![](https://i.imgur.com/tGXkXTq.png)
+
+例如我目前想到，利用它來放會員問卷，活動行事曆等東西，這些都是可以使用現成的免費服務或工具（如google form, typeform, google calendar），很快地可整合放入此 apk 當中。
+
+再回來看左側的選項，可以在"General info"底下的“Design”做一些調整修改
+
+例如更換主畫面上方的功能圖標，目前它僅提供四種選單功能：退出、訊息通知、分享、聯絡（打電話或線上聊天傳訊）
+![](https://i.imgur.com/bIaViIN.png)
+
+又如　loading image　則是在手機（或平板電腦）上打開此應用程式時，首先會看到的畫面
+![](https://i.imgur.com/BaP0SGx.png)
+
+介紹完一些圖示色彩變動與創建section　後，接下來要介紹左選單當中：office, products　二個東西。
+說穿了， office　就是辦公室地址和連絡方式，若有輸入這些資料，則在手機主選單上按「聯絡功能」小圖示後，可以直接快速撥打辦公室的電話，透過此軟體傳免費訊息給原軟體製作管理員（雙方可在 androidcreator.com 進行文字傳訊聊天）
+
+而　products　則是商品産品，androidcreator的用意該是讓小電商或網拍商快速製作自己的網路商店 app。為了測試它的功能，故意放了一些東西看看。
+
+最後二個	Send notifications，Conversations　功能，後者是在 office 部份提過，讓安裝者可以在此應用上，利用它的聯絡功能，和原軟體製作管理員進行線上文字通訊，對話記錄即在此。（androidcreator 也會發信到註冊的電郵，通知有收到安裝用戶的新訊息）
+
+至於　Send notifications　則是可以讓我們透過它，對有安裝此應用的用戶（且保留沒移除掉），發佈一些通知消息。
+
+選單倒數二個　ADs, Statistics 分別為廣告和 app 統計數據。
+
