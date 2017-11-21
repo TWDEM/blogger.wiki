@@ -109,3 +109,10 @@ Send notifications　則是可以讓我們透過它，對有安裝此應用的�
 選單倒數最後二個　ADs, Statistics 分別為廣告和 app 統計數據。
 
 https://imgur.com/a/r3nd8
+
+### 關於把 apk 發佈到應用市集
+1. 如何發佈到 google play (要繳20美元，所以沒試)
+
+2. 發佈到 amazon app store (免費，但台灣人安裝的好像很少？)
+
+3. Fdroid
