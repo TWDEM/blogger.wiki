@@ -78,7 +78,7 @@ step 3. 接下來出現的畫面是詢問這款手機應用的功能作用是什
 ![](https://i.imgur.com/pxGqOvo.png)
 
 而　products　則是商品産品，androidcreator的用意該是讓小電商或網拍商快速製作自己的網路商店 app。為了測試它的功能，故意放了一些東西看看。
-![](blob:https://imgur.com/950fac51-0ac6-4527-b3bb-b8c162cc5b7f)
+![](https://i.imgur.com/vdoIL2S.png)
 
 ### Chat/ notification
 最後二個	Send notifications，Conversations　功能，後者是在 office 部份提過，讓安裝者可以在此應用上，利用它的聯絡功能，和原軟體製作管理員進行線上文字通訊，對話記錄即在此。（androidcreator 也會發信到註冊的電郵，通知有收到安裝用戶的新訊息）
@@ -110,7 +110,7 @@ Send notifications　則是可以讓我們透過它，對有安裝此應用的�
 
 https://imgur.com/a/r3nd8
 
-### 關於把 apk 發佈到應用市集
+### 把 apk 發佈到應用市集
 1. 如何發佈到 google play (要繳20美元，所以沒試)
 
 2. 發佈到 amazon app store (免費，但台灣人安裝的好像很少？)
