@@ -1,7 +1,7 @@
 
 ## 利用 androidcreator，快速製作手機應用軟體（apk）
 
-[androidcreator](https://androidcreator.com)  網站好處：簡單易用免費無廣告；
+[androidcreator](https://androidcreator.com)  網站好處：簡單易用免費無廣告（100位安裝者以下）；
 
 缺點：陽春，版型有限且不太好看，內容必須為在線「資訊」，換言之無法支援無上網環境的使用。僅有 android 版，無 iphone, ipad 版本　
 
