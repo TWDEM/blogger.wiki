@@ -1,12 +1,12 @@
 
-利用 androidcreation ，快速製作手機應用軟體（apk）
+## 利用 androidcreator，快速製作手機應用軟體（apk）
 
-該網站好處：簡單易用免費無廣告；
+[androidcreator](https://androidcreator.com)  網站好處：簡單易用免費無廣告；
 
 缺點：陽春，版型有限且不太好看，內容必須為在線「資訊」，換言之無法支援無上網環境的使用。僅有 android 版，無 iphone, ipad 版本　
 
 
-首先利用電郵信箱，申請一個帳號
+**首先利用電郵信箱，申請一個帳號**
 
 ### 入門新手
 正常登入後即會在 Applications 底下看到　“Create App” 按鈕，然後它會一步一步自動帶領用戶完成自己的第一支手機應用
@@ -55,6 +55,8 @@ step 3. 接下來出現的畫面是詢問這款手機應用的功能作用是什
 
 例如我目前想到，利用它來放會員問卷，活動行事曆等東西，這些都是可以使用現成的免費服務或工具（如google form, typeform, google calendar），很快地可整合放入此 apk 當中。
 
+
+### Design / office/ products
 再回來看左側的選項，可以在"General info"底下的“Design”做一些調整修改
 
 例如更換主畫面上方的功能圖標，目前它僅提供四種選單功能：退出、訊息通知、分享、聯絡（打電話或線上聊天傳訊）
@@ -76,7 +78,9 @@ step 3. 接下來出現的畫面是詢問這款手機應用的功能作用是什
 ![](https://i.imgur.com/pxGqOvo.png)
 
 而　products　則是商品産品，androidcreator的用意該是讓小電商或網拍商快速製作自己的網路商店 app。為了測試它的功能，故意放了一些東西看看。
+![](blob:https://imgur.com/950fac51-0ac6-4527-b3bb-b8c162cc5b7f)
 
+### Chat/ notification
 最後二個	Send notifications，Conversations　功能，後者是在 office 部份提過，讓安裝者可以在此應用上，利用它的聯絡功能，和原軟體製作管理員進行線上文字通訊，對話記錄即在此。（androidcreator 也會發信到註冊的電郵，通知有收到安裝用戶的新訊息）
 
 Send notifications　則是可以讓我們透過它，對有安裝此應用的用戶（且保留沒移除掉），發佈一些通知消息。
@@ -102,6 +106,6 @@ Send notifications　則是可以讓我們透過它，對有安裝此應用的�
 ![](https://i.imgur.com/pJ68U6Y.png)
 
 
-選單倒數二個　ADs, Statistics 分別為廣告和 app 統計數據。
+選單倒數最後二個　ADs, Statistics 分別為廣告和 app 統計數據。
 
 https://imgur.com/a/r3nd8
