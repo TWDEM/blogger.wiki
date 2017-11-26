@@ -19,6 +19,8 @@
  - 檔案管理與密碼保存 
    - trello  組織帳號 
    - github  組織帳號
+   - DNS & email ( zoho master account )
+
 
 ### 發文上稿流程建議
 #### 從安全觀點考量
