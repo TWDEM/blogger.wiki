@@ -1,3 +1,8 @@
+## Domain Name
+ - mail server(zoho)
+ - CloudFlare (page rule)
+
+
 
 ## 網誌部份
  - 如何更換主題 
